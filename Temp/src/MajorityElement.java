@@ -3,7 +3,7 @@ import java.util.Arrays;
 public class MajorityElement {
 
     public static void main(String[] args) {
-        int[] arr = {1 ,1, 2, 2, 1, 2, 2};        /// Remember array will be sorted
+        int[] arr = {1 ,1, 1, 2, 2, 2, 2};        /// Remember array will be sorted
         int result = findVal(arr);
         System.out.print(result);
     }
@@ -21,7 +21,7 @@ public class MajorityElement {
                 }
             }
             if (count > n/2){
-                return arr[value];
+                return value;
             }
         }
         return -1;
