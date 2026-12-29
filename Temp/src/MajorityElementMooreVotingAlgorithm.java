@@ -5,6 +5,7 @@ public class MajorityElementMooreVotingAlgorithm {
         int result = findVal(arr);
         System.out.print(result);
     }
+
     private static int findVal(int[] arr) {
         int ans = 0;
         int count = 0;
