@@ -27,9 +27,5 @@ public class BuySellStockAlt {
 }
 /**
 
- It makes the greedy logic easier to explain to an interviewer:
- 1. Maintain the minimum stock price encountered so far.
- 2. Calculate the potential profit if we sell on the current day.
- 3. Update the maximum profit.
 
  */
